@@ -1,0 +1,13 @@
+/dist/
+/LK-Dark.vlt
+/.venv/
+/.ruff_cache/
+__pycache__/
+*.pyc
+*.dll
+*.pdb
+*.lib
+*.log
+*.ini
+Thumbs.db
+.DS_Store
